@@ -274,11 +274,11 @@
     <div id="resumeModal" role="dialog" aria-modal="true" aria-label="Resume viewer">
       <div class="modal-box">
         <div class="modal-header">
-          <h3>📄 <span>Resume</span> · Obire Israel</h3>
+          <h3>📄 <span>Resume</span> · Ashura IZZI</h3>
           <button class="modal-close" id="resumeModalClose" aria-label="Close resume">&times;</button>
         </div>
         <div class="modal-body">
-          <img src="resume/resume.png" alt="Obire Israel Resume" />
+          <img src="resume/resume.png" alt="Ashura IZZI Resume" />
         </div>
         <div class="modal-footer">
           <a href="resume/resume.png" download="Obire_Israel_Resume.png" class="btn-download">
