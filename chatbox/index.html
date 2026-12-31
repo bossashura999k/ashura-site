@@ -89,11 +89,10 @@
 
       document.getElementById('createAccountLink').addEventListener('click', (e) => {
         e.preventDefault();
-        const phone = '2347081472383';
-        const message = 'Hello Ashura, I want to Create an Account';
-        const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-        alert('Accounts are created by the admin. You will now be taken to WhatsApp to request one.');
-        window.location.href = url;
+        const subject = encodeURIComponent('Chatbox account request');
+        const body = encodeURIComponent('Hello Ashura, I would like to create an account.');
+        alert('Accounts are created by the admin. Your email app will open to request one.');
+        window.location.href = `mailto:obireoviemenaisrael@gmail.com?subject=${subject}&body=${body}`;
       });
     </script>
   </body>
